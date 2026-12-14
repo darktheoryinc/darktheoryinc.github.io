@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bohemian Seasons — Continue to Checkout</title>
+<style>
+  body { font-family: Georgia, serif; background:#faf6ef; color:#3b2f2f; margin:0; padding:24px; }
+  .wrap { max-width:640px; margin:0 auto; background:#fff; border-radius:12px; padding:28px; box-shadow:0 2px 12px rgba(0,0,0,.08); }
+  h1 { font-size:24px; margin:0 0 8px; }
+  p { line-height:1.5; }
+  .item { border:1px solid #e7ddcb; border-radius:8px; padding:14px 16px; margin:12px 0; }
+  .item .t { font-weight:bold; }
+  .item .p { color:#7a6a53; }
+  a.btn { display:inline-block; margin-top:10px; background:#b5651d; color:#fff; text-decoration:none; padding:10px 18px; border-radius:8px; }
+  .note { color:#7a6a53; font-size:14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Bohemian Seasons</h1>
+  <p>Thanks for shopping with us on Facebook. Your item is sold and shipped through our Etsy shop — tap below to finish checkout securely on Etsy.</p>
+  <div id="items"></div>
+  <p class="note" id="fallback" style="display:none">You can browse the full shop here: <a href="https://www.etsy.com/shop/BohemianSeasons">etsy.com/shop/BohemianSeasons</a></p>
+</div>
+<script>
+  var PRODUCTS = {"4638583898": {"title": "Complete Nativity Printable Bundle, Holy Family, Shepherds and Wise Men, Christmas Cards, Wall Art, Kids Craft, Digital Download", "url": "https://www.etsy.com/listing/4638583898/complete-nativity-printable-bundle-holy", "price": "16.99"}, "4638578760": {"title": "Three Wise Men Printable Bundle, Follow the Star Christmas Card, Tags, Stickers, Wall Art, Kids Craft, Wrap, Digital Download", "url": "https://www.etsy.com/listing/4638578760/three-wise-men-printable-bundle-follow", "price": "9.99"}, "4638581011": {"title": "Printable Christmas Wrapping Paper, Three Wise Men Gift Wrap, Pastel Christian Paper, Letter, A4 and 11x17 Digital Download", "url": "https://www.etsy.com/listing/4638581011/printable-christmas-wrapping-paper-three", "price": "3.99"}, "4638577494": {"title": "Three Wise Men Cut Out Set for Kids, Printable Nativity Craft, Christmas Sunday School Activity, Letter and A4 Digital Download", "url": "https://www.etsy.com/listing/4638577494/three-wise-men-cut-out-set-for-kids", "price": "3.99"}, "4638579711": {"title": "Follow the Star Wall Art, Printable Three Wise Men Print, Pastel Christian Christmas Decor, 5x7, 8x10 and A4 Digital Download", "url": "https://www.etsy.com/listing/4638579711/follow-the-star-wall-art-printable-three", "price": "4.99"}, "4638576104": {"title": "Printable Three Wise Men Stickers, Follow the Star Christmas Sticker Sheet, Christian Stickers, Letter and A4 Download", "url": "https://www.etsy.com/listing/4638576104/printable-three-wise-men-stickers-follow", "price": "2.49"}, "4638575266": {"title": "Printable Christmas Gift Tags, Follow the Star, Three Wise Men Present Labels, Christian Gift Tags, Letter and A4 Digital Download", "url": "https://www.etsy.com/listing/4638575266/printable-christmas-gift-tags-follow-the", "price": "2.49"}, "4638574246": {"title": "Follow the Star Christmas Card, Printable Three Wise Men Card, Pastel Nativity Epiphany Card, Letter and A4 Digital Download", "url": "https://www.etsy.com/listing/4638574246/follow-the-star-christmas-card-printable", "price": "1.99"}, "4638459734": {"title": "Shepherds and Angel Printable Bundle, Glory to God Christmas Card, Tags, Stickers, Wall Art, Kids Craft, Wrap, Digital Download", "url": "https://www.etsy.com/listing/4638459734/shepherds-and-angel-printable-bundle", "price": "9.99"}, "4638459356": {"title": "Printable Christmas Wrapping Paper, Shepherds and Angel Gift Wrap, Pastel Christian Paper, Letter, A4 and 11x17 Digital Download", "url": "https://www.etsy.com/listing/4638459356/printable-christmas-wrapping-paper", "price": "3.99"}, "4638789371": {"title": "Nativity Ornament, Ceramic Christmas Ornament, Holy Family Keepsake, Pastel Christian Christmas Gift", "url": "https://www.etsy.com/listing/4638789371/nativity-ornament-ceramic-christmas", "price": "17.99"}, "4638789267": {"title": "Friends and Pets Christmas Ornament, Ceramic Holiday Keepsake, Pastel Boho Tree Decoration", "url": "https://www.etsy.com/listing/4638789267/friends-and-pets-christmas-ornament", "price": "17.99"}, "4638784904": {"title": "Nativity Stable Christmas Ornament, Ceramic Holiday Keepsake, Pastel Boho Tree Decoration", "url": "https://www.etsy.com/listing/4638784904/nativity-stable-christmas-ornament", "price": "17.99"}, "4638784814": {"title": "Snowman Family Christmas Ornament, Ceramic Holiday Keepsake, Pastel Boho Tree Decoration", "url": "https://www.etsy.com/listing/4638784814/snowman-family-christmas-ornament", "price": "17.99"}, "4638788999": {"title": "Penguin Christmas Ornament, Ceramic Holiday Keepsake, Pastel Boho Tree Decoration", "url": "https://www.etsy.com/listing/4638788999/penguin-christmas-ornament-ceramic", "price": "17.99"}, "4638788893": {"title": "Reindeer Christmas Ornament, Ceramic Holiday Keepsake, Pastel Boho Tree Decoration", "url": "https://www.etsy.com/listing/4638788893/reindeer-christmas-ornament-ceramic", "price": "17.99"}, "4638788757": {"title": "Friends and Snowman Family Christmas Mug, Pastel Holiday Coffee Cup, 11oz Gift", "url": "https://www.etsy.com/listing/4638788757/friends-and-snowman-family-christmas-mug", "price": "16.99"}, "4638788681": {"title": "Reindeer Christmas Greeting Cards with Envelopes, Pastel Boho Holiday Cards, 1 to 50 Pack", "url": "https://www.etsy.com/listing/4638788681/reindeer-christmas-greeting-cards-with", "price": "12.92"}, "4638788615": {"title": "Nativity Christmas Coaster, Cork Back Holiday Drink Coaster, Pastel Christian Gift", "url": "https://www.etsy.com/listing/4638788615/nativity-christmas-coaster-cork-back", "price": "19.46"}, "4638784264": {"title": "Reindeer Christmas Tote Bag, Pastel Holiday Gift Bag, Boho Winter Shopping Tote", "url": "https://www.etsy.com/listing/4638784264/reindeer-christmas-tote-bag-pastel", "price": "33.16"}};
+  function parseProducts() {
+    var q = new URLSearchParams(window.location.search);
+    var raw = q.get('products') || '';
+    var out = [];
+    raw.split(',').forEach(function(part) {
+      var seg = part.split(':');
+      var id = (seg[0] || '').trim();
+      var qty = parseInt(seg[1] || '1', 10) || 1;
+      if (id && PRODUCTS[id]) out.push({id: id, qty: qty, info: PRODUCTS[id]});
+    });
+    return out;
+  }
+  var items = parseProducts();
+  var box = document.getElementById('items');
+  if (items.length === 0) {
+    document.getElementById('fallback').style.display = 'block';
+  } else {
+    items.forEach(function(it) {
+      var d = document.createElement('div');
+      d.className = 'item';
+      d.innerHTML = '<div class="t"></div><div class="p"></div>';
+      d.querySelector('.t').textContent = it.info.title + (it.qty > 1 ? ' x ' + it.qty : '');
+      d.querySelector('.p').textContent = '$' + it.info.price + ' on Etsy';
+      var a = document.createElement('a');
+      a.className = 'btn'; a.href = it.info.url; a.textContent = 'Continue to Etsy to check out';
+      d.appendChild(a);
+      box.appendChild(d);
+    });
+    if (items.length === 1) {
+      setTimeout(function(){ window.location.href = items[0].info.url; }, 2500);
+    }
+  }
+</script>
+</body>
+</html>
