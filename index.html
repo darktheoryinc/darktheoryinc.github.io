@@ -12,8 +12,6 @@
   header { text-align:center; padding:44px 20px 8px; }
   header h1 { font-size:44px; margin:0 0 10px; }
   header p { font-size:18px; color:#6b5847; margin:0 auto; max-width:640px; line-height:1.5; }
-  .shop-btn { display:inline-block; margin-top:18px; background:#7a4a21; color:#fdf8ef; text-decoration:none; padding:13px 26px; border-radius:999px; font-size:17px; }
-  .shop-btn:hover { background:#5f3818; }
   .wrap { max-width:1100px; margin:0 auto; padding:24px 20px 56px; }
   h2 { font-size:27px; margin:38px 0 4px; }
   .sub { color:#6b5847; margin:0 0 18px; font-size:16px; }
@@ -28,6 +26,17 @@
   .price .was { text-decoration:line-through; color:#9a8871; font-size:14px; margin-left:4px; }
   .btn { display:inline-block; text-align:center; background:#b5651d; color:#fff; text-decoration:none; padding:11px 18px; border-radius:9px; font-size:15.5px; }
   .btn:hover { background:#9c5517; }
+  .panel { background:#fff; border-radius:14px; box-shadow:0 2px 14px rgba(90,64,32,.10); padding:28px 30px; margin-top:40px; }
+  .panel h2 { margin:0 0 12px; }
+  .panel p { font-size:16.5px; line-height:1.65; margin:0 0 12px; }
+  .panel p:last-child { margin-bottom:0; }
+  .panel .tagline { font-style:italic; color:#7a4a21; }
+  .pgrid { display:grid; grid-template-columns:repeat(auto-fit, minmax(230px, 1fr)); gap:18px; margin-top:6px; }
+  .pitem h3 { font-size:16px; margin:0 0 6px; color:#7a4a21; }
+  .pitem p { font-size:15px; line-height:1.55; margin:0; color:#4a3a30; }
+  .contact-links { display:flex; flex-wrap:wrap; gap:12px; margin-top:16px; }
+  .btn.alt { background:#fff; color:#7a4a21; border:2px solid #b5651d; padding:9px 18px; }
+  .btn.alt:hover { background:#f3e7d3; }
   footer { text-align:center; padding:30px 20px 44px; color:#6b5847; font-size:15px; line-height:1.6; }
   footer a { color:#7a4a21; }
   @media (max-width:560px) { header h1 { font-size:34px; } }
@@ -38,7 +47,6 @@
 <header>
   <h1>Bohemian Seasons</h1>
   <p>Seasonal printables, gifts and decor — handmade with love, sold through our Etsy shop.</p>
-  <a class="shop-btn" href="https://www.etsy.com/shop/BohemianSeasons" target="_blank" rel="noopener">Visit the full Bohemian Seasons Etsy shop</a>
 </header>
 <div class="wrap">
   <h2>Gifts &amp; decor, made to order</h2>
@@ -544,10 +552,45 @@
       </div>
     </div>
   </div>
+  <div class="panel" id="about">
+    <h2>About Bohemian Seasons</h2>
+    <p>Bohemian Seasons is the small New York studio of maker Rav Shiva, who designs every piece himself in a soft pastel watercolour style. What began with Christmas cards and ornaments has grown into a year-round collection of printables, gifts and decor — including our Caring Cards for life's tender moments, and a growing family of animal friends: Pip the Penguin, Rosie the Reindeer, the Snow Family, and a bear, a fox and a bunny who appear in every season. Physical gifts are made to order with care by our production partner, and printables are instant downloads you can print at home in minutes. Everything here is made to be given — to family, to friends, and to anyone who could use a little warmth.</p>
+    <p class="tagline">Bohemian Seasons — a gift for all precious moments.</p>
+  </div>
+  <div class="panel" id="good-to-know">
+    <h2>Good to know before you buy</h2>
+    <div class="pgrid">
+      <div class="pitem">
+        <h3>Made to order, with tracking</h3>
+        <p>Physical gifts are made to order just for you once you place your order, then shipped to you with tracking. Please allow the production and shipping times shown on each Etsy listing at checkout.</p>
+      </div>
+      <div class="pitem">
+        <h3>Free US shipping over $35</h3>
+        <p>US orders of $35 or more ship free. Every purchase is completed securely on Etsy — this website never takes payments or card details.</p>
+      </div>
+      <div class="pitem">
+        <h3>30-day returns on physical items</h3>
+        <p>Physical items can be returned within 30 days — and if anything arrives damaged or isn't right, message us and we'll make it right. The details on each Etsy listing govern.</p>
+      </div>
+      <div class="pitem">
+        <h3>Instant downloads</h3>
+        <p>Printables are delivered instantly by Etsy, ready to print at home. Downloads can't be returned once downloaded — but if a file ever gives you trouble, message us and we'll make it right.</p>
+      </div>
+    </div>
+  </div>
+  <div class="panel" id="contact">
+    <h2>Say hello</h2>
+    <p>Questions about an order, a file, or a gift idea? The fastest way to reach Rav is the message button on our Etsy shop — we usually reply within 24 hours. You can also find us on Facebook, where a new design is posted every day.</p>
+    <div class="contact-links">
+      <a class="btn" href="https://www.etsy.com/shop/BohemianSeasons" target="_blank" rel="noopener">Message us on Etsy</a>
+      <a class="btn alt" href="https://www.facebook.com/profile.php?id=1477707105430539" target="_blank" rel="noopener">Bohemian Seasons on Facebook</a>
+    </div>
+  </div>
 </div>
 <footer>
   Every purchase is completed securely on Etsy.<br>
-  <a href="https://www.etsy.com/shop/BohemianSeasons" target="_blank" rel="noopener">Visit the full Bohemian Seasons Etsy shop</a>
+  <a href="https://www.etsy.com/shop/BohemianSeasons" target="_blank" rel="noopener">Visit the full Bohemian Seasons Etsy shop</a> &middot; <a href="https://www.facebook.com/profile.php?id=1477707105430539" target="_blank" rel="noopener">Bohemian Seasons on Facebook</a><br>
+  &copy; 2026 Bohemian Seasons, New York, USA.
 </footer>
 </body>
 </html>
